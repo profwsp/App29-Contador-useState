@@ -17,7 +17,7 @@ export default function Contador() {
 
       <TouchableOpacity style={estilos.botaoDiminuir}
       onPress={() => setContador(contador - 1)}>
-        <Text style={estilos.botaoTexto}>Diminuir</Text>
+        <Text style={estilos.botaoTexto}>Diminuir </Text>
       </TouchableOpacity>
 
       <TouchableOpacity style={estilos.botaoReset}
